@@ -7,4 +7,4 @@ Text Messages
 Images
 Videos
 
-other Messages can follow, e.g. Contact, Location, File if the back end is enlarged for these types.
+Other Messages can follow, e.g. Contact, Location, File if the back end is enlarged for these types.
